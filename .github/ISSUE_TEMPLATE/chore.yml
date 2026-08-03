@@ -1,0 +1,40 @@
+name: Chore
+description: Non-logic-changing work (docs, config, infra, tooling)
+title: "FE: Chore - "
+labels: ["chore", "frontend"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: T-shirt size estimate
+      options:
+        - S
+        - M
+        - L
+        - XL
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How soon does this need to happen?
+      options:
+        - Low (nice to have, no rush)
+        - Medium (should be done this sprint)
+        - High (blocking, needs immediate attention)
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+    validations:
+      required: false
