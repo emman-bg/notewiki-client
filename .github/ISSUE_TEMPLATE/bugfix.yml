@@ -1,0 +1,58 @@
+name: Bugfix
+description: Fix broken existing behavior
+title: "FE: Bugfix - "
+labels: ["bugfix", "frontend"]
+body:
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: T-shirt size estimate
+      options:
+        - S
+        - M
+        - L
+        - XL
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How bad is this bug?
+      options:
+        - Low (cosmetic, minor inconvenience)
+        - Medium (workaround exists)
+        - High (broken feature, no workaround)
+        - Critical (data loss, security, app unusable)
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How soon does this need to happen?
+      options:
+        - Low (nice to have, no rush)
+        - Medium (should be done this sprint)
+        - High (blocking, needs immediate attention)
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: false
