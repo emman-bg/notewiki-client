@@ -2,7 +2,7 @@ name: Copy Issue Labels
 
 on:
   pull_request:
-    types: [opened, edited, reopened]
+    types: [opened]
 
 jobs:
   copy-labels:
